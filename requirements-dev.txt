@@ -16,9 +16,9 @@ mccabe==0.7.0
     # via pylint
 mypy-extensions==1.2.0
     # via isort
-packaging==26.3
+packaging==26.4
     # via pytest
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via pylint
 pluggy==1.7.0
     # via pytest
@@ -28,5 +28,5 @@ pylint==4.1.4
     # via -r requirements-dev.in
 pytest==9.2.0
     # via -r requirements-dev.in
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via pylint
