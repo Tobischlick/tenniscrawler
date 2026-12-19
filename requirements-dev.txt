@@ -18,7 +18,7 @@ mypy-extensions==1.2.0
     # via isort
 packaging==26.4
     # via pytest
-platformdirs==4.14.9
+platformdirs==4.16.0
     # via pylint
 pluggy==1.7.0
     # via pytest
