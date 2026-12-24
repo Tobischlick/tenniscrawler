@@ -4,7 +4,7 @@
 #
 #    pip-compile --output-file=requirements-dev.txt --strip-extras requirements-dev.in
 #
-astroid==4.4.1
+astroid==4.4.2
     # via pylint
 dill==0.4.1
     # via pylint
@@ -24,7 +24,7 @@ pluggy==1.7.0
     # via pytest
 pygments==2.21.0
     # via pytest
-pylint==4.2.0
+pylint==4.2.1
     # via -r requirements-dev.in
 pytest==9.2.0
     # via -r requirements-dev.in
